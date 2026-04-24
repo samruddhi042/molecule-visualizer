@@ -106,10 +106,10 @@ python -m streamlit run main.py   #Run Streamlit directly via Python
 
 Made with ❤️ by:
 
+- Veer Gandhi
 - Samruddhi Chavan  
-- Veer Gandhi  
-- Tanuja Gawali  
-- Sanchit Borikar  
+- Sanchit Borikar
+- Tanuja Gawali 
 *Under the guidance of Prof. Ketki Kshirsagar (VIT Pune)*
 
 ---
@@ -119,7 +119,3 @@ Made with ❤️ by:
 MIT License – feel free to use, modify, and contribute!
 
 ---
-
-## 🌐 Live Demo
-
-> Coming soon – deploy on [Streamlit Cloud](https://share.streamlit.io), Hugging Face Spaces, or Render.
