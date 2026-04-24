@@ -109,7 +109,8 @@ Made with ❤️ by:
 - Veer Gandhi
 - Samruddhi Chavan  
 - Sanchit Borikar
-- Tanuja Gawali 
+- Tanuja Gawali
+  
 *Under the guidance of Prof. Ketki Kshirsagar (VIT Pune)*
 
 ---
